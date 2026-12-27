@@ -1,15 +1,84 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:7c3aed&height=220&section=header&text=Tony%20Mulunda&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Analyst%20%7C%20BI%20Developer%20%7C%20Front-End%20Developer&descAlignY=58&descSize=20" width="100%" alt="Tony Mulunda: Data Analyst, BI Developer, Front-End Developer" />
+<a href="https://scarface96.github.io/Portfolio-website/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+    <img src="assets/hero-light.svg" width="100%" alt="Tony Mulunda: Data Analyst, BI Developer and Front-End Developer in Johannesburg" />
+  </picture>
+</a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1100&color=38BDF8&center=true&vCenter=true&width=900&lines=Turning+data+into+decisions.;Python+%2B+SQL+analysis+that+publishes+itself.;Machine+learning%2C+dashboards+and+data+stories.;Open+to+Data+Analyst%2C+BI+and+Junior+Data+Engineering+roles." alt="Typing animation: Turning data into decisions. Python and SQL analysis that publishes itself. Machine learning, dashboards and data stories." />
+<br/><br/>
 
-<br/>
-
-<a href="https://github.com/Scarface96?tab=repositories"><img src="https://img.shields.io/badge/Explore%20My%20Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my projects" /></a>
+<a href="https://scarface96.github.io/Portfolio-website/"><img src="https://img.shields.io/badge/See%20my%20portfolio-0B6B62?style=for-the-badge&logoColor=white" alt="See my portfolio" /></a>
 <a href="https://www.linkedin.com/in/tony-mulunda"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+<a href="https://github.com/Scarface96?tab=repositories"><img src="https://img.shields.io/badge/All%20my%20projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="All my projects" /></a>
 
 </div>
+
+---
+
+## 🎮 Play With the Work
+
+My newest builds all run in your browser. Tap a picture to open one.
+
+<a href="https://scarface96.github.io/deep-sql-analysis/">
+  <img src="assets/play-deep-sql.svg" width="100%" alt="Deep SQL analysis: a question types itself and a bar chart answers it" />
+</a>
+
+**Deep SQL analysis.** Load a CSV, Excel, JSON or Parquet file, pick one of 15 questions, and get the answer, a chart and the SQL behind it. The database runs in your browser, so your file never leaves your device. SQL · DuckDB-Wasm · JavaScript
+
+[**Open the app →**](https://scarface96.github.io/deep-sql-analysis/) · [Code →](https://github.com/Scarface96/deep-sql-analysis)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://scarface96.github.io/Portfolio-website/play/fifty-hertz/index.html"><img src="assets/play-fifty-hertz.svg" width="100%" alt="Fifty Hertz: a small city runs from day to night" /></a>
+
+**Fifty Hertz.** Keep a city's power grid at 50 hertz for one day, with coal that is slow, hydro that runs out and gas that costs a lot.
+
+TypeScript · Canvas · simulation
+
+[**Play →**](https://scarface96.github.io/Portfolio-website/play/fifty-hertz/index.html) · [Code](https://github.com/Scarface96/fifty-hertz)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://scarface96.github.io/rondo-machine/"><img src="assets/play-rondo-machine.svg" width="100%" alt="Rondo Machine: five rings of beads with a hand sweeping round" /></a>
+
+**Rondo Machine.** A drum machine made of rings. Every ring has its own number of steps, and every sound is made in code.
+
+TypeScript · Web Audio · SVG
+
+[**Play →**](https://scarface96.github.io/rondo-machine/) · [Code](https://github.com/Scarface96/rondo-machine)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://scarface96.github.io/Portfolio-website/play/isle-survey/index.html#quiet-otter-1"><img src="assets/play-isle-survey.svg" width="100%" alt="Isle Survey: a contour map of a made-up island with a walking route" /></a>
+
+**Isle Survey.** Type your name and get your own island, drawn as a hiking map with the quickest walk across it.
+
+TypeScript · A* path finding · Canvas
+
+[**Draw an island →**](https://scarface96.github.io/Portfolio-website/play/isle-survey/index.html) · [Code](https://github.com/Scarface96/isle-survey)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://sebenzacv.floot.app"><img src="assets/play-sebenza-cv.svg" width="100%" alt="Sebenza CV: a plain CV wipes away to a clear, specific one" /></a>
+
+**Sebenza CV.** A live CV and job-application service for South African job seekers. AI drafts from the client's own facts and a person checks every line.
+
+React · TypeScript · Postgres
+
+[**Visit →**](https://sebenzacv.floot.app) · [Code](https://github.com/Scarface96/sebenza-cv)
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -20,7 +89,7 @@ I’m **Tony Mulunda**, a data analyst and front-end developer. I turn raw data 
 - 📊 I analyse data with **Python, SQL, Excel, Power BI and Tableau**, and query it with **PostgreSQL, MySQL and DuckDB**.
 - 🧠 I build and compare predictive models with **scikit-learn** and **statsmodels**, and explain them in business terms: odds ratios, lift, and what a retention campaign is worth.
 - 🔁 My analysis is **code, not screenshots**: tested Python pipelines that rebuild interactive **Plotly** reports and publish them with **GitHub Actions** whenever the data or code changes.
-- 💻 I build responsive web apps with **React, JavaScript, Tailwind and Firebase**.
+- 💻 I build responsive web apps with **React, TypeScript, JavaScript, Tailwind and Firebase**.
 - 🚀 I’m looking for **Data Analyst, BI Analyst and Junior Data Engineering** roles.
 
 ---
@@ -51,6 +120,18 @@ I’m **Tony Mulunda**, a data analyst and front-end developer. I turn raw data 
 <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,firebase,git,github" alt="HTML, CSS, JavaScript, React, Tailwind, Firebase, Git, GitHub" />
 
 </div>
+
+---
+
+## 📁 Case Files
+
+Three end-to-end studies with SQL, Python, tests and a live dashboard. The data is synthetic, made with a fixed seed.
+
+| Study | What it found | Links |
+|---|---|---|
+| **Mining fleet monitoring** | A sensor drift rule flagged **74%** of machine breakdowns, a median 27 hours early | [Dashboard](https://scarface96.github.io/fleet-remote-monitoring-analytics/) · [Code](https://github.com/Scarface96/fleet-remote-monitoring-analytics) |
+| **Port terminal operations** | Ships waited **6.3 times** as long once berths were 80% busy | [Dashboard](https://scarface96.github.io/port-terminal-operations-analytics/) · [Code](https://github.com/Scarface96/port-terminal-operations-analytics) |
+| **Loan book risk** | The new 560-599 credit score band ran at **16.1%** early arrears and explains the whole rise | [Dashboard](https://scarface96.github.io/loan-book-risk-analysis/) · [Code](https://github.com/Scarface96/loan-book-risk-analysis) |
 
 ---
 
@@ -242,11 +323,6 @@ HTML · CSS · JavaScript
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Scarface96&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Scarface96&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-<br/>
-
 <img src="https://streak-stats.demolab.com/?user=Scarface96&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 
 <br/><br/>
@@ -278,12 +354,8 @@ Roles and projects where I can work on:
 
 ### 🤝 Let’s Build Something Useful
 
-If you’re hiring, collaborating or need someone who combines **data, analytics and development**, explore the live reports above or connect with me on LinkedIn.
+If you’re hiring, collaborating or need someone who combines **data, analytics and development**, explore the live reports above, see [my portfolio](https://scarface96.github.io/Portfolio-website/) or connect with me on LinkedIn.
 
 <img src="https://komarev.com/ghpvc/?username=Scarface96&style=for-the-badge&color=2563eb" alt="Profile views" />
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:7c3aed&height=120&section=footer" width="100%" alt="" />
 
 </div>
