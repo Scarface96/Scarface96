@@ -9,9 +9,9 @@
 
 <br/><br/>
 
-<a href="https://scarface96.github.io/Portfolio-website/"><img src="https://img.shields.io/badge/See%20my%20portfolio-0B6B62?style=for-the-badge&logoColor=white" alt="See my portfolio" /></a>
-<a href="https://www.linkedin.com/in/tony-mulunda"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-<a href="https://github.com/Scarface96?tab=repositories"><img src="https://img.shields.io/badge/All%20my%20projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="All my projects" /></a>
+<a href="https://scarface96.github.io/Portfolio-website/"><img src="assets/button-portfolio.svg" height="40" alt="See my portfolio" /></a>
+<a href="https://www.linkedin.com/in/tony-mulunda"><img src="assets/button-linkedin.svg" height="40" alt="Connect on LinkedIn" /></a>
+<a href="https://github.com/Scarface96?tab=repositories"><img src="assets/button-projects.svg" height="40" alt="All my projects" /></a>
 
 </div>
 
